@@ -1,0 +1,9 @@
+{
+  "name": "Bastaa — your whole school bag, delivered",
+  "short_name": "Bastaa",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#FFF8EE",
+  "theme_color": "#FF6B35",
+  "icons": [{ "src": "icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }]
+}
