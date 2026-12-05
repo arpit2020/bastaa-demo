@@ -9,9 +9,14 @@
     <link rel="manifest" href="/bastaa-demo/manifest.webmanifest" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Poppins:wght@400;500;600;700&display=swap" rel="stylesheet" />
+    <script>
+      // apply the saved theme before first paint (see src/theme.tsx)
+      try { var d = document.documentElement, p = localStorage.getItem("bastaa.palette"), t = localStorage.getItem("bastaa.theme");
+        d.dataset.palette = p === "pastel" ? "pastel" : "vivid"; if (t === "light" || t === "dark") d.dataset.theme = t; } catch (e) {}
+    </script>
     <title>Bastaa — your whole school bag, delivered</title>
-    <script type="module" crossorigin src="/bastaa-demo/assets/index-DN4OZZ_y.js"></script>
-    <link rel="stylesheet" crossorigin href="/bastaa-demo/assets/index-DOUbnrz4.css">
+    <script type="module" crossorigin src="/bastaa-demo/assets/index-DVRgakDO.js"></script>
+    <link rel="stylesheet" crossorigin href="/bastaa-demo/assets/index-BOQiQXXZ.css">
   </head>
   <body>
     <div id="root"></div>
